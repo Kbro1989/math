@@ -1,6 +1,6 @@
 # Mathematics manuscript collection
 
-**748 manuscripts covering 379 result families.**
+**756 manuscripts covering 381 result families.**
 
 [**Read the overview PDF**](overview.pdf).
 
@@ -9446,6 +9446,94 @@ We prove an effective form of Pink’s conjecture for complex mixed Shimura vari
 &emsp;[The extended Riemann hypothesis for Dedekind zeta functions](preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf)
 
 We give a proof of the extended Riemann hypothesis for Dedekind zeta functions. For every number field <i>K</i>, each zero of ζ<sub><i>K</i></sub>(<i>s</i>) in 0 &lt; Re <i>s</i> &lt; 1 has real part 1/2.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-385"></a>**385. Beal’s conjecture and powerful progressions.** Proves Beal’s conjecture. If $`x^i+y^j=z^k`$ in positive integers with $`i,j,k\ge 3`$, then the three bases have a common prime divisor. Equal exponents give Fermat’s Last Theorem. The papers also solve the positive Nagell–Ljunggren equation and the signed rational Catalan equation. A positive integer is powerful if every prime divisor occurs at least twice. The Erdős–Mollin–Walsh conjecture follows from the stronger result that no three powerful integers form an arithmetic progression of step one or two. The proofs use height inequalities from arithmetic tensor geometry. ([Lean](lean/docs/385.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Beal’s conjecture and primes of order three](preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+
+We prove Beal’s conjecture. If $`x^i+y^j=z^k`$ in positive integers with $`i,j,k\ge3`$, then $`x,y,z`$ have a common prime divisor. The case of equal exponents gives a new proof of Fermat’s Last Theorem. We also solve the Nagell–Ljunggren equation in positive integers and the signed Catalan equation over the rationals. Two signed powers of nonzero rationals with integer exponents at least two, not both two, can sum to one only as $`9-8=1`$, up to interchanging the terms.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions](preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf)
+
+A positive integer is powerful if every prime divisor occurs at least twice. We prove the Erdős–Mollin–Walsh conjecture that no three consecutive positive integers are powerful. More generally, if $`n-d,n,n+d`$ are powerful integers with $`n>d>0`$, then $`d\ge3`$ and $`d>n^{1-3/\sqrt{10}}/52`$. A product formula for measurements on frequency intervals gives a height bound. We finish the cases $`d=1,2`$ by a computer-assisted search in pairs of ideal lattices.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Simultaneous adelic comparison and arithmetic tensor geometry](preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf)
+
+We compare geometric and local values of nonzero tensors with algebraic integer entries and indices placed in the plane. One geometric functional and one probability law per prime work for every tensor at every positive scale. The sum of the expected losses is bounded by the scale times the average logarithmic Frobenius norm at infinity. In a limit of finite rings we construct measurements on frequency intervals. When independent inputs range over the full ring in a common sector and are initially recorded only at height zero, the cost of measuring a polynomial depends on it only through the least rescaled valuation of its nonconstant coefficients.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Absolute spectral height inequalities on the projective line](preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf)
+
+We bound how closely algebraic points on the projective line can approach rational targets at several finite places. The points and orders of approximation may vary from one frequency interval to the next. Under a balance condition the bound uses absolute heights and an explicit quadratic form, with no error depending on the degrees of the points. For nonrational points we remove the condition by adjusting the target heights.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+<a name="family-386"></a>**386. The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups.** For every elliptic curve over ℚ, the rank of the group of rational points equals the order of vanishing of its <i>L</i>-function at 1. This resolves the Birch and Swinnerton-Dyer conjecture in its Millennium Prize formulation. The Riemann hypothesis holds for these curves and all their symmetric powers.
+
+Every abelian variety over a number field has a finite Tate–Shafarevich group. In positive characteristic, we prove the Tate conjecture for divisors. For abelian varieties over global function fields, this yields both finiteness of the Tate–Shafarevich group and the full Birch and Swinnerton-Dyer formula. ([Lean](lean/docs/386.md))
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf)
+
+We prove that for every elliptic curve $`E/\mathbb Q`$ the rank of $`E(\mathbb Q)`$ equals the order of vanishing of $`L(E,s)`$ at 1. This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over ℚ.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[Finiteness of Tate–Shafarevich groups of abelian varieties over number fields](preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf)
+
+We prove that for every abelian variety over a number field, the Tate–Shafarevich group is finite.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf)
+
+For every elliptic curve <i>E</i> over ℚ and every integer $`m\ge1`$, we prove that all zeros of the completed <i>L</i>-function of $`\mathop{\mathrm{Sym}}\nolimits ^m E`$ have real part $`(m+1)/2`$. We develop an arithmetic analogue of the intersection theory of Frobenius graphs over finite fields. A global height inequality gives a lower bound for an arithmetic degree, while local intersection estimates at the primes give an upper bound for the same degree. Comparing these bounds yields enough cancellation in weighted sums of Frobenius traces to rule out zeros off the critical line.
+
+</td>
+</tr></tbody>
+<tbody><tr>
+<td>
+
+&emsp;[The Tate conjecture for divisors in positive characteristic](preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf)
+
+We prove the Tate conjecture for divisors on smooth proper varieties over finitely generated fields of positive characteristic. Over finite fields the result holds integrally at every invertible prime. We deduce the full Birch and Swinnerton-Dyer formula and finiteness of the Tate–Shafarevich group for all abelian varieties over global function fields.
 
 </td>
 </tr></tbody>

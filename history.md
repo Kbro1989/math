@@ -2,6 +2,30 @@
 
 For any withdrawn papers, their README files explain the gap and link to the retracted manuscript. For any updated papers, previously published editions remain accessible through the version notes in their README.
 
+## December 19, 2026
+
+**New Results Added**
+
+*The Birch and Swinnerton-Dyer rank conjecture and Tate–Shafarevich groups* ([family 386](CONTENTS.md#family-386)). Four manuscripts give proofs of the rank conjecture for every elliptic curve over ℚ, the Riemann hypothesis for these curves and their symmetric powers, and finiteness of Tate–Shafarevich groups for abelian varieties over number fields. The rank result over ℚ leaves the leading coefficient undetermined in general. Our [earlier paper on low Selmer corank](preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026/exact-bsd-low-selmer-corank.pdf) gives the full formula in coranks zero and one.
+
+Over global function fields, the paper on the Tate conjecture for divisors deduces the full Birch and Swinnerton-Dyer formula and finiteness of Tate–Shafarevich groups for all abelian varieties.
+
+- [On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over ℚ](preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf)
+- [Finiteness of Tate–Shafarevich groups of abelian varieties over number fields](preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf)
+- [The Riemann hypothesis for elliptic curves over ℚ and their symmetric powers](preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf)
+- [The Tate conjecture for divisors in positive characteristic](preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf)
+
+## December 14, 2026
+
+**New Results Added**
+
+*Beal’s conjecture and powerful progressions* ([family 385](CONTENTS.md#family-385)). Four manuscripts develop [arithmetic tensor geometry](preprints/Arithmetic-tensor-geometry-December-11-2026/paper.pdf) further to study sums of perfect powers and gaps between powerful integers. They prove Beal’s conjecture, giving a new proof of Fermat’s Last Theorem, and settle the Erdős–Mollin–Walsh conjecture on three consecutive powerful integers. The applications include the positive Nagell–Ljunggren equation and the signed Catalan equation over the rationals.
+
+- [Beal’s conjecture and primes of order three](preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf)
+- [The Erdős–Mollin–Walsh conjecture and gaps in powerful progressions](preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf)
+- [Simultaneous adelic comparison and arithmetic tensor geometry](preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/paper.pdf)
+- [Absolute spectral height inequalities on the projective line](preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/paper.pdf)
+
 ## December 12, 2026
 
 **New Results Added**
